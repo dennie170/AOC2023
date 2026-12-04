@@ -7,7 +7,7 @@ class Runner {
         @JvmStatic
         fun main(args: Array<String>) {
 //            runAll()
-            runDay(2026, 1)
+            runDay(2026, 2)
 //           runYear(2024)
         }
 
